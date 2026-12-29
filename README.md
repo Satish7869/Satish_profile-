@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Satish K.
+# 👋 Hey, I'm Satish Kumar
 
 ### 💻 PHP & Full-Stack Developer | WordPress | Shopify | Laravel
 
